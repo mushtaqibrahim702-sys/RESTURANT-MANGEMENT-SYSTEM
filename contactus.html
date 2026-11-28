@@ -23,16 +23,17 @@
 
         <h1>Contact Us</h1>
 
-        <form>
-            <input type="text" placeholder="Enter Your Name" required>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Enter Your Name" required>
 
-            <input type="email" placeholder="Enter Your Email" required>
+            <input type="email" id="email" placeholder="Enter Your Email" required>
 
-            <input type="text" placeholder="Subject">
+            <input type="text" id="subject" placeholder="Subject">
 
-            <textarea placeholder="Write Your Message"></textarea>
+            <textarea id="message" placeholder="Write Your Message"></textarea>
 
             <button type="submit">Send Message</button>
+            <p id="formMessage"></p>
         </form>
 
         <div class="info">
