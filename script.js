@@ -18,3 +18,19 @@ function confirmBooking() {
         );
     }
 }
+
+let form = document.getElementById("contactForm");
+
+form.addEventListener("submit", function (event) {
+    event.preventDefault(); 
+
+    let name = document.getElementById("name").value;
+    let message = document.getElementById("message").value;
+
+    if (name === "" || message === "") {
+        alert("Please naam aur message likhein.");
+    } else {
+        alert("Thank you " + name + "! Aapka message send ho gaya hai.");
+        form.reset(); // 
+    }
+});
