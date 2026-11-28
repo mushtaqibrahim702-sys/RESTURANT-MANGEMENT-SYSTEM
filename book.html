@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOK US - Foodies Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Foodies<span> Restaurant</span></div>
+        <ul class="nav-links">
+            <li><a href="project.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="book.html">Book a Table</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+        </ul>
+    </nav>
+    <section  class="booking-section">
+        <div class="form-container">
+            <h2>Book a Table</h2>
+                <form id="bookingForm">
+                    <input type="text" id="name" placeholder="Full Name">
+                    <input type="email" id="email" placeholder="Email Address">
+                    <input type="date" id="date">
+                    <input type="number" id="guests" placeholder="Number of Guests" min="1">
+                    <input type="time" id="time">
+                    <textarea id="requests" placeholder="Special Requests"></textarea>
+                    <button type="button" onclick="confirmBooking()"> Confirm Booking </button>
+                    <button type="reset"> Reset </button>
+                </form>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 Foodies Restaurant. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
